@@ -1,0 +1,16 @@
+```python
+import random
+
+def roll_dice():
+    return random.randint(1, 6)
+
+player1 = roll_dice()
+player2 = roll_dice()
+
+if player1 > player2:
+    print("Player 1 wins!")
+elif player2 > player1:
+    print("Player 2 wins!")
+else:
+    print("It's a tie!")
+```
